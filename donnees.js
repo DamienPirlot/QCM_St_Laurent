@@ -36,7 +36,6 @@ chronometre("60","Le temps est écoulé !");
 
 
 theme("4eme : La Loi d'Ohm");
-aide("aide1","pages/TableauSeuilFgaz.pdf","800","600");
 
 debut("Questions sur la relation entre Tension, Courant et Résistance.");
 
@@ -3119,6 +3118,7 @@ faux("La resistance thermique R s'exprime en metre carre kelvin par watt");
 
 theme("St laurent : Le circuit frigorifique");
 debut("Le circuit frigorifique.");
+aide("aide1","pages/TableauSeuilFgaz.pdf","800","600");
 
 quest("C001. - Le rôle du détendeur est :");
 rep("[x] d'alimenter l'évaporateur");
