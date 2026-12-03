@@ -39,7 +39,6 @@ theme("4eme : La Loi d'Ohm");
 
 debut("Questions sur la relation entre Tension, Courant et Résistance.");
 
-
 quest("Quelle est la formule correcte de la Loi d'Ohm ?//a");
 rep("[ ] P = U x I");
 rep("[x] U = R x I");
@@ -3603,6 +3602,8 @@ faux("Le point critique du diagramme enthalpique porte toujours le numero 8 dans
 
 theme("St Laurent : L'agrégation du froid - Part1");
 debut("Préparation à l'examen sur l'agrégation frigorifique");
+
+aide("aide1","pages/TableauRecap.pdf","800","600");
 
 quest("AgrFroid001 : Quels frigorigènes attaquent la couche d'ozone ?://a");
 rep("[x] Les (H)CFC");
