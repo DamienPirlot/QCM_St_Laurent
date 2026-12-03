@@ -36,7 +36,7 @@ chronometre("60","Le temps est écoulé !");
 
 
 theme("4eme : La Loi d'Ohm");
-aide("aide1","pages/cours_circuit.html","800","600"); 
+aide("aide1","pages/TableauSeuilFgaz.pdf","800","600");
 
 debut("Questions sur la relation entre Tension, Courant et Résistance.");
 
