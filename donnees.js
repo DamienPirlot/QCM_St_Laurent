@@ -4301,6 +4301,8 @@ faux("Avec un systeme de detection de fuites, la frequence de controle pour 400 
 theme("St Laurent : L'agrégation du froid - Part2");
 debut("Préparation à l'examen sur l'agrégation frigorifique");
 
+aide("aide1","pages/SynthesesCertifications.pdf","800","600");
+
 quest("AgrFroid100 : Quelles sont les fréquences du contrôle d'étanchéité d'une installation contenant 800 tonnes équivalent CO2 de HFC, tenant compte du fait qu'un système de détection de fuites a dû être installé?://a");
 rep("[ ] 1 mois");
 rep("[ ] 3 mois");
@@ -5025,6 +5027,8 @@ faux("Chaque bouteille de recuperation de fluide frigorigene doit obligatoiremen
 theme("St Laurent : L'agrégation du froid - Part3");
 debut("Préparation à l'examen sur l'agrégation frigorifique");
 
+aide("aide1","pages/SynthesesCertifications.pdf","800","600");
+
 quest("AgrFroid200 : Chaque bouteille de récupération de fluide frigorigène :://a");
 rep("[ ] doit obligatoirement être stockée dans un frigo");
 rep("[ ] peut être remplie jusqu'à 90% de sa capacité");
@@ -5734,6 +5738,8 @@ faux("Le R407C etant un melange non azeotrope, son remplissage doit se faire en 
 
 theme("St Laurent : L'agrégation du froid - Part4");
 debut("Préparation à l'examen sur l'agrégation frigorifique");
+
+aide("aide1","pages/SynthesesCertifications.pdf","800","600");
 
 quest("AgrFroid300 : Le remplissage en phase liquide est requis dans le cas :://a");
 rep("[ ] du R134a");
@@ -6445,6 +6451,7 @@ faux("Le bulbe d'un detendeur a point MOP contient volontairement une charge red
 theme("St Laurent : L'agrégation du froid - Part5");
 debut("Préparation à l'examen sur l'agrégation frigorifique");
 
+aide("aide1","pages/SynthesesCertifications.pdf","800","600");
 
 quest("AgrFroid400 : Qu'y a-t-il dans le capteur d'un détendeur à PMA (MOP) ?://a");
 rep("[ ] Plus de réfrigérant que dans un détendeur normal");
