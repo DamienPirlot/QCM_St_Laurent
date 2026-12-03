@@ -3603,7 +3603,7 @@ faux("Le point critique du diagramme enthalpique porte toujours le numero 8 dans
 theme("St Laurent : L'agrégation du froid - Part1");
 debut("Préparation à l'examen sur l'agrégation frigorifique");
 
-aide("aide1","pages/TableauRecap.pdf","800","600");
+aide("aide1","pages/SynthesesCertifications.pdf","800","600");
 
 quest("AgrFroid001 : Quels frigorigènes attaquent la couche d'ozone ?://a");
 rep("[x] Les (H)CFC");
